@@ -1,0 +1,11 @@
+a=int(input("enter your number:"))
+b=int(input("enter your number:"))
+c=(a+b)
+d=(a-b)
+e=(a*b)
+f=(a/b)
+print("ADDITION OF THIS NUM IS",c)
+print("SUBSTRACTION OF THIS NUM IS",d)
+print("MULTIPLICATION OF THIS NUM IS",e)
+print("DIVISION OF THIS NUM IS",f)
+
